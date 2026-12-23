@@ -29,12 +29,11 @@ A replay pairs exact MCP tool requests against reference measurements and compar
 
 ## Links
 
-- Open MCP endpoint: `https://mcp.zerotrustphysics.com/mcp`
+- Open MCP endpoint: `https://mcp.zerotrustphysics.com/mcp/open`
 - Website & `/llms.txt`: https://zerotrustphysics.com
-- Self-serve RLVR Domain Packs ($9,500) & Bundle ($39,500): https://zerotrustphysics.com/offers/fast-start/
+- [Current tasks and delivery](https://zerotrustphysics.com/offers/)
 - Hugging Face organization: https://huggingface.co/zero-trust-physics
 - Paper (version 2.0): https://doi.org/10.5281/zenodo.23517223
-- Engine reference source (`v0.15.3`, Apache-2.0): https://github.com/johnkruze/zero-trust-physics-engine
 - John Kruze, CEO: kruze@zerotrustphysics.com
 
 ---
